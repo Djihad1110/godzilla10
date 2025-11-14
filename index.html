@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta name="color-scheme" content="light">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hallo Godzilla! </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <audio id="bgMusic" loop>
+        <source src="lagu.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Landing Page -->
+    <div id="landingPage" class="page active">
+        <div class="container">
+            <h1 class="title-main">🌟 Ya Selamat Datang  🌟</h1>
+            <p class="subtitle">Tekan tombol untuk memulai sesi tanya jawab</p>
+            <button id="startBtn" class="btn-start">Lets Go! 🚀</button>
+            <button id="toggleMusic" class="btn-music">🎵 Musik: OFF</button>
+        </div>
+    </div>
+
+    <!-- Layer 1: Nama dan Panggilan -->
+    <div id="layer1" class="page">
+        <div class="container">
+            <div class="form-box">
+                <h2 class="title">Perkenalan Dulu Yagesya</h2>
+                <div class="input-group">
+                    <label>Siapa nama anda sebenarnya (serius)?</label>
+                    <input type="text" id="namaLengkap" placeholder="Ketik nama kamu di sini...">
+                </div>
+                <div class="input-group">
+                    <label>Apakah anda keberatan jika dipanggil Godzilla?</label>
+                    <input type="text" id="namaPanggilan" placeholder="Kalau iya, kamu pengen dipanggil apa?...">
+                </div>
+                <button id="nextBtn1" class="btn-next">Lanjut dek! 💫</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Layer 2: Asal Kota -->
+    <div id="layer2" class="page">
+        <div class="container">
+            <div class="form-box">
+                <h2 class="title" id="greetingText"></h2>
+                <p class="question">Eh iya, kamu nih askot mana sih? (serius) </p>
+                <p class="subtitle-text">Soalnya dulu waktu pertama kali kenalan, kamu ngeles mulu aiih</p>
+                <div class="input-group">
+                    <label>Asal Kota:</label>
+                    <input type="text" id="asalKota" placeholder=" Arab, Amerika, Swedia ?">
+                </div>
+                <button id="nextBtn2" class="btn-next">Lanjut yagesya! 🌆</button>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Layer 3: Minta Instagram -->
+    <div id="layer3" class="page">
+        <div class="container">
+            <div class="form-box">
+                <h2 class="title" id="greetingText"></h2>
+                <p class="question">Agar silaturahmi tidak terputus, jika diperbolehkan apakah bisa lempar IG nya kak? </p>
+                <div class="button-container">
+                    <button id="btnTidak" class="btn-no">Tidak </button>
+                    <button id="btnBoleh" class="btn-yes">Boleh dong! </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Layer 4: Isi Instagram -->
+    <div id="layer4" class="page">
+        <div class="container">
+            <div class="form-box">
+                <h2 class="title">Agak pemaksaan sedikit hehe</h2>
+                <div class="input-group">
+                    <label>Silahkan diisi:</label>
+                    <input type="text" id="instagram" placeholder="dilarang nipu/scam">
+                </div>
+                <button id="nextBtn4" class="btn-next">Kirim! 📱</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Layer 5: Pesan dan Terima Kasih -->
+    <div id="layer5" class="page">
+        <div class="container">
+            <div class="form-box">
+                <h2 class="title">Hehe Makasih Udah Nurut! 😂</h2>
+                <p class="funny-text">Maaf ya kalo kesannya aku maksa wkwkwk <br>Tapi kan jadi gapenasaran lagi</p>
+                <div class="input-group">
+                    <label>Ada yang mau kamu sampaikan ke aku?</label>
+                    <textarea id="pesan" rows="5" placeholder="Apapun boleh (marah karna tadi memaksa juga tidak apa-apa wkwkwk) 💬"></textarea>
+                </div>
+                <button id="submitBtn" class="btn-submit">Kirim Pesan! 🚀</button>
+            </div>
+        </div>
+    </div>
+ <!-- Password Modal -->
+    <div id="passwordModal" class="password-modal">
+        <div class="password-content">
+            <h2>🔒 Masukkan Password</h2>
+            <p>Hanya admin yang bisa akses halaman ini</p>
+            <input type="password" id="passwordInput" placeholder="Ketik password...">
+            <div class="password-buttons">
+                <button id="submitPassword" class="btn-password-submit">Masuk</button>
+                <button id="cancelPassword" class="btn-password-cancel">Batal</button>
+            </div>
+            <p class="password-error" id="passwordError"></p>
+        </div>
+    </div>
+
+    <!-- Admin Page -->
+    <div id="adminPage" class="page admin-page">
+        <div class="container">
+            <h2 class="title" style="color: white;">📋 Daftar Teman Baru!</h2>
+            <button id="refreshBtn" class="btn-refresh">🔄 Refresh</button>
+            <button id="backBtn" class="btn-back">← Kembali</button>
+            <div id="responsesList" class="responses-list"></div>
+        </div>
+    </div>
+
+
+    <!-- Success Message -->
+    <div id="successMessage" class="success-modal">
+        <div class="success-content">
+            <h2>✨ Berhasil Terkirim! ✨</h2>
+            <p>Makasih yaa udah ngisi ini, jangan lupa streknya yaa god</p>
+            <p>Semoga masuk surga</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    
+</body>
+</html>
